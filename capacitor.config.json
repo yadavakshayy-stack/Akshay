@@ -1,0 +1,13 @@
+{
+  "appId": "com.aquaglaze.salestracker",
+  "appName": "Smartphone Sales Tracker",
+  "webDir": "dist",
+  "backgroundColor": "#030014",
+  "android": {
+    "backgroundColor": "#030014",
+    "allowMixedContent": false
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}
